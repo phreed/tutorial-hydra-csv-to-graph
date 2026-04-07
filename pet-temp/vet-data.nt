@@ -1,0 +1,270 @@
+<urn:hydra:vet:vertex:appointment_10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_10> <urn:hydra:vet:day> "Fri"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_10> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_10> .
+<urn:hydra:vet:vertex:appointment_10> <urn:hydra:vet:reasonForAppointment> "Weekly check-up\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_10> <urn:hydra:vet:time> "Afternoon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_11> <urn:hydra:vet:day> "Mon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_11> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_11> .
+<urn:hydra:vet:vertex:appointment_11> <urn:hydra:vet:reasonForAppointment> "Weekly check-up\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_11> <urn:hydra:vet:time> "Morning"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_12> <urn:hydra:vet:day> "Tue"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_12> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_12> .
+<urn:hydra:vet:vertex:appointment_12> <urn:hydra:vet:reasonForAppointment> "Post-Roomba incident therapy\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_12> <urn:hydra:vet:time> "Afternoon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_13> <urn:hydra:vet:day> "Wed"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_13> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_13> .
+<urn:hydra:vet:vertex:appointment_13> <urn:hydra:vet:reasonForAppointment> "Shell buffing\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_13> <urn:hydra:vet:time> "Morning"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_14> <urn:hydra:vet:day> "Thu"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_14> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_14> .
+<urn:hydra:vet:vertex:appointment_14> <urn:hydra:vet:reasonForAppointment> "Teeth brushing\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_14> <urn:hydra:vet:time> "Afternoon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_15> <urn:hydra:vet:day> "Fri"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_15> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_15> .
+<urn:hydra:vet:vertex:appointment_15> <urn:hydra:vet:reasonForAppointment> "One-sided waddle\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_15> <urn:hydra:vet:time> "Morning"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_16> <urn:hydra:vet:day> "Mon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_16> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_16> .
+<urn:hydra:vet:vertex:appointment_16> <urn:hydra:vet:reasonForAppointment> "Weekly check-up\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_16> <urn:hydra:vet:time> "Afternoon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_17> <urn:hydra:vet:day> "Tue"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_17> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_17> .
+<urn:hydra:vet:vertex:appointment_17> <urn:hydra:vet:reasonForAppointment> "Zoomies\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_17> <urn:hydra:vet:time> "Morning"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_18> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_18> <urn:hydra:vet:day> "Wed"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_18> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_18> .
+<urn:hydra:vet:vertex:appointment_18> <urn:hydra:vet:reasonForAppointment> "Dog afraid of own tail (idntity crisis)\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_18> <urn:hydra:vet:time> "Afternoon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_19> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_19> <urn:hydra:vet:day> "Thu"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_19> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_19> .
+<urn:hydra:vet:vertex:appointment_19> <urn:hydra:vet:reasonForAppointment> "Weekly check-up\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_19> <urn:hydra:vet:time> "Morning"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_1> <urn:hydra:vet:day> "Mon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_1> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_1> .
+<urn:hydra:vet:vertex:appointment_1> <urn:hydra:vet:reasonForAppointment> "Weekly check-up\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_1> <urn:hydra:vet:time> "Morning"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_2> <urn:hydra:vet:day> "Mon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_2> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_2> .
+<urn:hydra:vet:vertex:appointment_2> <urn:hydra:vet:reasonForAppointment> "Weekly check-up\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_2> <urn:hydra:vet:time> "Afternoon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_3> <urn:hydra:vet:day> "Tue"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_3> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_3> .
+<urn:hydra:vet:vertex:appointment_3> <urn:hydra:vet:reasonForAppointment> "Bandage change\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_3> <urn:hydra:vet:time> "Morning"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_4> <urn:hydra:vet:day> "Tue"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_4> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_4> .
+<urn:hydra:vet:vertex:appointment_4> <urn:hydra:vet:reasonForAppointment> "Excessive tail-chasing\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_4> <urn:hydra:vet:time> "Afternoon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_5> <urn:hydra:vet:day> "Wed"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_5> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_5> .
+<urn:hydra:vet:vertex:appointment_5> <urn:hydra:vet:reasonForAppointment> "Shedding issue\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_5> <urn:hydra:vet:time> "Morning"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_6> <urn:hydra:vet:day> "Wed"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_6> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_6> .
+<urn:hydra:vet:vertex:appointment_6> <urn:hydra:vet:reasonForAppointment> "Howling at moon\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_6> <urn:hydra:vet:time> "Afternoon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_7> <urn:hydra:vet:day> "Thu"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_7> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_7> .
+<urn:hydra:vet:vertex:appointment_7> <urn:hydra:vet:reasonForAppointment> "Lasagna-induced food coma followup\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_7> <urn:hydra:vet:time> "Morning"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_8> <urn:hydra:vet:day> "Thu"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_8> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_8> .
+<urn:hydra:vet:vertex:appointment_8> <urn:hydra:vet:reasonForAppointment> "Scale polishing\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_8> <urn:hydra:vet:time> "Afternoon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Appointment> .
+<urn:hydra:vet:vertex:appointment_9> <urn:hydra:vet:day> "Fri"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_9> <urn:hydra:vet:involvesPet> <urn:hydra:vet:vertex:pet_9> .
+<urn:hydra:vet:vertex:appointment_9> <urn:hydra:vet:reasonForAppointment> "Stuck in toilet paper roll (agai)\"\""^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:appointment_9> <urn:hydra:vet:time> "Morning"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_10> <urn:hydra:vet:afraidOf> "rat"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_10> <urn:hydra:vet:email> "willow@witchlight.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_10> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_10> .
+<urn:hydra:vet:vertex:owner_10> <urn:hydra:vet:name> "Willow Rosenberg"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_10> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_10> .
+<urn:hydra:vet:vertex:owner_11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_11> <urn:hydra:vet:afraidOf> "turtle"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_11> <urn:hydra:vet:email> "sean.h@example.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_11> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_11> .
+<urn:hydra:vet:vertex:owner_11> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_17> .
+<urn:hydra:vet:vertex:owner_11> <urn:hydra:vet:name> "Sean Hayden"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_11> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_11> .
+<urn:hydra:vet:vertex:owner_11> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_18> .
+<urn:hydra:vet:vertex:owner_12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_12> <urn:hydra:vet:afraidOf> "dragon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_12> <urn:hydra:vet:email> "harry@wizarddetective.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_12> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_12> .
+<urn:hydra:vet:vertex:owner_12> <urn:hydra:vet:name> "Harry Dresden"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_12> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_12> .
+<urn:hydra:vet:vertex:owner_13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_13> <urn:hydra:vet:afraidOf> "wolf"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_13> <urn:hydra:vet:email> "karla.turtle@mail.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_13> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_13> .
+<urn:hydra:vet:vertex:owner_13> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_18> .
+<urn:hydra:vet:vertex:owner_13> <urn:hydra:vet:name> "Karla Stainthorpe"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_13> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_13> .
+<urn:hydra:vet:vertex:owner_13> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_17> .
+<urn:hydra:vet:vertex:owner_14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_14> <urn:hydra:vet:afraidOf> "rabbit"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_14> <urn:hydra:vet:email> "raj.p@example.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_14> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_16> .
+<urn:hydra:vet:vertex:owner_14> <urn:hydra:vet:name> "Raj Patel"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_14> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_16> .
+<urn:hydra:vet:vertex:owner_15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_15> <urn:hydra:vet:afraidOf> "ferret"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_15> <urn:hydra:vet:email> "elijah.n@example.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_15> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_15> .
+<urn:hydra:vet:vertex:owner_15> <urn:hydra:vet:name> "Elijah Nguyen"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_15> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_15> .
+<urn:hydra:vet:vertex:owner_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_1> <urn:hydra:vet:afraidOf> "snake"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_1> <urn:hydra:vet:email> "zara.b@example.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_1> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_1> .
+<urn:hydra:vet:vertex:owner_1> <urn:hydra:vet:name> "Zara Beckham"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_1> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_1> .
+<urn:hydra:vet:vertex:owner_2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_2> <urn:hydra:vet:afraidOf> "rat"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_2> <urn:hydra:vet:email> "sabrina@witchmail.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_2> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_2> .
+<urn:hydra:vet:vertex:owner_2> <urn:hydra:vet:name> "Sabrina Spellman"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_2> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_2> .
+<urn:hydra:vet:vertex:owner_3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_3> <urn:hydra:vet:afraidOf> "cat"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_3> <urn:hydra:vet:email> "roger.doglover@mail.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_3> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_3> .
+<urn:hydra:vet:vertex:owner_3> <urn:hydra:vet:name> "Roger Radcliffe"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_3> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_3> .
+<urn:hydra:vet:vertex:owner_4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_4> <urn:hydra:vet:afraidOf> "wolf"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_4> <urn:hydra:vet:email> "andy.d@example.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_4> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_4> .
+<urn:hydra:vet:vertex:owner_4> <urn:hydra:vet:name> "Andy Davis"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_4> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_4> .
+<urn:hydra:vet:vertex:owner_5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_5> <urn:hydra:vet:afraidOf> "rabbit"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_5> <urn:hydra:vet:email> "buffy.slayer@mail.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_5> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_14> .
+<urn:hydra:vet:vertex:owner_5> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_5> .
+<urn:hydra:vet:vertex:owner_5> <urn:hydra:vet:name> "Buffy Triggs"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_5> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_14> .
+<urn:hydra:vet:vertex:owner_5> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_5> .
+<urn:hydra:vet:vertex:owner_6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_6> <urn:hydra:vet:afraidOf> "turtle"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_6> <urn:hydra:vet:email> "stacia.k@example.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_6> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_19> .
+<urn:hydra:vet:vertex:owner_6> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_6> .
+<urn:hydra:vet:vertex:owner_6> <urn:hydra:vet:name> "Stacia Kirk"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_6> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_19> .
+<urn:hydra:vet:vertex:owner_6> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_6> .
+<urn:hydra:vet:vertex:owner_7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_7> <urn:hydra:vet:afraidOf> "dog"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_7> <urn:hydra:vet:email> "jon.garfield@mail.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_7> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_7> .
+<urn:hydra:vet:vertex:owner_7> <urn:hydra:vet:name> "Jon Arbuckle"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_7> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_7> .
+<urn:hydra:vet:vertex:owner_8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_8> <urn:hydra:vet:afraidOf> "hedgehog"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_8> <urn:hydra:vet:email> "maeve.oc@example.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_8> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_8> .
+<urn:hydra:vet:vertex:owner_8> <urn:hydra:vet:name> "Maeve O’Connor"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_8> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_8> .
+<urn:hydra:vet:vertex:owner_9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Owner> .
+<urn:hydra:vet:vertex:owner_9> <urn:hydra:vet:afraidOf> "penguin"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_9> <urn:hydra:vet:email> "saar.l@example.com"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_9> <urn:hydra:vet:hasAppt> <urn:hydra:vet:vertex:appointment_9> .
+<urn:hydra:vet:vertex:owner_9> <urn:hydra:vet:name> "Saar Lockwood"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:owner_9> <urn:hydra:vet:owns> <urn:hydra:vet:vertex:pet_9> .
+<urn:hydra:vet:vertex:pet_10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_10> <urn:hydra:vet:animalType> "cat"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_10> <urn:hydra:vet:friendsWith> <urn:hydra:vet:vertex:pet_12> .
+<urn:hydra:vet:vertex:pet_10> <urn:hydra:vet:name> "Mochi"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_11> <urn:hydra:vet:animalType> "cat"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_11> <urn:hydra:vet:foughtWith> <urn:hydra:vet:vertex:pet_17> .
+<urn:hydra:vet:vertex:pet_11> <urn:hydra:vet:friendsWith> <urn:hydra:vet:vertex:pet_17> .
+<urn:hydra:vet:vertex:pet_11> <urn:hydra:vet:name> "Shadow"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_12> <urn:hydra:vet:animalType> "dog"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_12> <urn:hydra:vet:name> "Rocket"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_13> <urn:hydra:vet:animalType> "turtle"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_13> <urn:hydra:vet:name> "Lunchbox "^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_14> <urn:hydra:vet:animalType> "rat"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_14> <urn:hydra:vet:name> "Blob"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_15> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_15> <urn:hydra:vet:animalType> "penguin"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_15> <urn:hydra:vet:foughtWith> <urn:hydra:vet:vertex:pet_18> .
+<urn:hydra:vet:vertex:pet_15> <urn:hydra:vet:name> "Quack"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_16> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_16> <urn:hydra:vet:animalType> "clouded leopard"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_16> <urn:hydra:vet:name> "Nimbus"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_17> <urn:hydra:vet:animalType> "dog"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_17> <urn:hydra:vet:name> "Tofu"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_18> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_18> <urn:hydra:vet:animalType> "hedgehog"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_18> <urn:hydra:vet:name> "Waffle"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_19> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_19> <urn:hydra:vet:animalType> "cat"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_19> <urn:hydra:vet:foughtWith> <urn:hydra:vet:vertex:pet_5> .
+<urn:hydra:vet:vertex:pet_19> <urn:hydra:vet:friendsWith> <urn:hydra:vet:vertex:pet_5> .
+<urn:hydra:vet:vertex:pet_19> <urn:hydra:vet:name> "Potato"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_1> <urn:hydra:vet:animalType> "rabbit"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_1> <urn:hydra:vet:foughtWith> <urn:hydra:vet:vertex:pet_5> .
+<urn:hydra:vet:vertex:pet_1> <urn:hydra:vet:friendsWith> <urn:hydra:vet:vertex:pet_15> .
+<urn:hydra:vet:vertex:pet_1> <urn:hydra:vet:name> "Fiver"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_2> <urn:hydra:vet:animalType> "cat"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_2> <urn:hydra:vet:foughtWith> <urn:hydra:vet:vertex:pet_12> .
+<urn:hydra:vet:vertex:pet_2> <urn:hydra:vet:friendsWith> <urn:hydra:vet:vertex:pet_8> .
+<urn:hydra:vet:vertex:pet_2> <urn:hydra:vet:name> "Salem"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_3> <urn:hydra:vet:animalType> "dog"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_3> <urn:hydra:vet:foughtWith> <urn:hydra:vet:vertex:pet_7> .
+<urn:hydra:vet:vertex:pet_3> <urn:hydra:vet:friendsWith> <urn:hydra:vet:vertex:pet_13> .
+<urn:hydra:vet:vertex:pet_3> <urn:hydra:vet:name> "Pongo"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_4> <urn:hydra:vet:animalType> "dog"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_4> <urn:hydra:vet:foughtWith> <urn:hydra:vet:vertex:pet_10> .
+<urn:hydra:vet:vertex:pet_4> <urn:hydra:vet:friendsWith> <urn:hydra:vet:vertex:pet_16> .
+<urn:hydra:vet:vertex:pet_4> <urn:hydra:vet:name> "Slink"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_5> <urn:hydra:vet:animalType> "snake"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_5> <urn:hydra:vet:friendsWith> <urn:hydra:vet:vertex:pet_18> .
+<urn:hydra:vet:vertex:pet_5> <urn:hydra:vet:name> "Noodle"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_6> <urn:hydra:vet:animalType> "wolf"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_6> <urn:hydra:vet:foughtWith> <urn:hydra:vet:vertex:pet_13> .
+<urn:hydra:vet:vertex:pet_6> <urn:hydra:vet:friendsWith> <urn:hydra:vet:vertex:pet_9> .
+<urn:hydra:vet:vertex:pet_6> <urn:hydra:vet:name> "Fuzz"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_7> <urn:hydra:vet:animalType> "cat"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_7> <urn:hydra:vet:friendsWith> <urn:hydra:vet:vertex:pet_14> .
+<urn:hydra:vet:vertex:pet_7> <urn:hydra:vet:name> "Garfield"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_8> <urn:hydra:vet:animalType> "dragon"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_8> <urn:hydra:vet:foughtWith> <urn:hydra:vet:vertex:pet_14> .
+<urn:hydra:vet:vertex:pet_8> <urn:hydra:vet:name> "Toast"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:hydra:vet:Pet> .
+<urn:hydra:vet:vertex:pet_9> <urn:hydra:vet:animalType> "ferret"^^<http://www.w3.org/2001/XMLSchema#string> .
+<urn:hydra:vet:vertex:pet_9> <urn:hydra:vet:foughtWith> <urn:hydra:vet:vertex:pet_16> .
+<urn:hydra:vet:vertex:pet_9> <urn:hydra:vet:name> "Pancake"^^<http://www.w3.org/2001/XMLSchema#string> .
