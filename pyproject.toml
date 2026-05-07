@@ -33,6 +33,10 @@ requests = ">=2.32"
 cmd = "pytest"
 description = "Run the test suite"
 
+[tool.pixi.feature.test.tasks.tutorial]
+cmd = "python vet-clinic/vet-clinic-pg-rdf.py"
+description = "Run the vet clinic tutorial script without Jupyter"
+
 [tool.pixi.feature.test.tasks.console]
 cmd = "python"
 env = { PYTHONPATH = "src/main/python" }
