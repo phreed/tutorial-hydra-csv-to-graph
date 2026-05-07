@@ -19,7 +19,10 @@ channels = ["conda-forge"]
 platforms = ["osx-64", "osx-arm64", "linux-64", "win-64"]
 
 [tool.pixi.dependencies]
-hydra-python = ">=0.14.1"
+hydra-python = ">=0.15"
+hydra-pg = ">=0.15"
+hydra-rdf = ">=0.15"
+hydra-kernel = ">=0.15"
 rdflib = ">=7.0"
 
 [tool.pixi.pypi-dependencies]
@@ -53,10 +56,19 @@ description = "Register the Jupyter kernel for this project"
 
 [tool.pixi.feature.jupyter.dependencies]
 jupyterlab = ">=4.0"
+jupytext = ">=1.16"
 
 [tool.pixi.feature.jupyter.tasks.jupyter]
 cmd = "jupyter lab"
 description = "Launch JupyterLab"
+
+[tool.pixi.feature.jupyter.tasks.jupytext-sync]
+cmd = "jupytext --sync vet-clinic-pg-rdf.ipynb"
+description = "Sync notebook to paired .py script"
+
+[tool.pixi.feature.jupyter.tasks.jupytext-pair]
+cmd = "jupytext --set-formats \"ipynb,vet-clinic//py:percent\" vet-clinic-pg-rdf.ipynb"
+description = "Configure jupytext pairing for the notebook (run once)"
 
 # [tool.pixi.feature.gdotv.dependencies]
 # gdotv = "*"
