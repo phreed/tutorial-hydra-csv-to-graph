@@ -107,7 +107,8 @@ import hydra.shacl.coder as shacl_coder
 import hydra.demos.genpg.transform as Transform
 import hydra.dsl.types as types
 from hydra.context import Context
-from hydra.generation import bootstrap_graph
+from hydra.lexical import graph_with_primitives
+from hydra.sources.libraries import standard_library
 
 print("Imports OK.")     
 
@@ -404,7 +405,7 @@ def decode_table_io(table_type, path):
 
 
 def run_pipeline(source_dir, table_schemas, mapping):
-    g  = bootstrap_graph()
+    g  = graph_with_primitives(tuple(standard_library().values()), ())
     cx = Context(trace=(), messages=(), other=FrozenDict({}))
 
     # Group specs by source table
@@ -553,7 +554,7 @@ def _term_to_literal(term):
             return rdf_utils.encode_literal(lit)
         case _:
             xsd = "http://www.w3.org/2001/XMLSchema#"
-            return rdf.Literal(str(term), rdf.Iri(xsd + "string"), None)
+            return rdf.Literal(str(term), rdf.Iri(xsd + "string"), Nothing())
 
 rdf_env = pg_rdf_env.PgRdfEnvironment(
     encode_vertex_id     = lambda v:  _term_to_iri("vertex:", v),
@@ -696,8 +697,11 @@ def _empty_common(constraints=frozenset(), target_class=frozenset()):
 def _prop_type_to_shape(pt):
     prop_constraints = (
         frozenset([shacl.PropertyShapeConstraintMinCount(1)]) if pt.required else frozenset())
+    match pt.value:
+        case core.TypeLiteral(value=lt): common = shacl_coder.encode_literal_type(lt)
+        case _: common = shacl_coder.encode_literal_type(core.LiteralTypeString())
     return shacl.PropertyShape(
-        common=shacl_coder.encode_literal_type(pt.value),
+        common=common,
         constraints=prop_constraints,
         default_value=None,
         description=rdf.LangStrings(FrozenDict({})),
@@ -767,7 +771,7 @@ def _property_shape_to_triples(subj, ps):
         match psc:
             case shacl.PropertyShapeConstraintMinCount(value=n):
                 triples.append(rdf.Triple(subj, rdf.Iri(SH + "minCount"),
-                    rdf.NodeLiteral(rdf.Literal(str(n), rdf.Iri(XSD + "integer"), None))))
+                    rdf.NodeLiteral(rdf.Literal(str(n), rdf.Iri(XSD + "integer"), Nothing()))))
     return triples
 
 def _common_constraint_to_triples(subj, cc):
@@ -903,3 +907,5 @@ sparql(shapes_rdf, """
         ?prop sh:path ?path .
     } ORDER BY ?shape ?path
 """, "Node shapes and their property paths")
+
+# %%

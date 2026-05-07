@@ -63,11 +63,11 @@ cmd = "jupyter lab"
 description = "Launch JupyterLab"
 
 [tool.pixi.feature.jupyter.tasks.jupytext-sync]
-cmd = "jupytext --sync vet-clinic-pg-rdf.ipynb"
+cmd = "jupytext --sync vet-clinic/vet-clinic-pg-rdf.py"
 description = "Sync notebook to paired .py script"
 
 [tool.pixi.feature.jupyter.tasks.jupytext-pair]
-cmd = "jupytext --set-formats \"ipynb,vet-clinic//py:percent\" vet-clinic-pg-rdf.ipynb"
+cmd = "jupytext --set-formats \"ipynb,vet-clinic//py:percent\" vet-clinic/vet-clinic-pg-rdf.py"
 description = "Configure jupytext pairing for the notebook (run once)"
 
 # [tool.pixi.feature.gdotv.dependencies]
